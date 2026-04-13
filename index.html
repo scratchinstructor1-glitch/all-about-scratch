@@ -3,125 +3,212 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>All About Scratch</title>
+  <title>Scratch Guide</title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      background-color: #f4f4f4;
-      color: #333;
-      line-height: 1.6;
-    }
-    header {
-      background-color: #ff7f27;
-      color: white;
-      padding: 20px;
-      text-align: center;
-    }
-    nav {
-      background: #333;
-      display: flex;
-      justify-content: center;
-    }
-    nav a {
-      color: white;
-      padding: 15px 20px;
-      text-decoration: none;
-      display: block;
-    }
-    nav a:hover {
-      background: #ff7f27;
-    }
-    section {
-      display: none;
-      padding: 25px;
-      max-width: 1000px;
-      margin: auto;
-      background: white;
-      margin-top: 20px;
-      border-radius: 12px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
-    }
-    section.active {
-      display: block;
-    }
-    h2 {
-      color: #ff7f27;
-    }
-    footer {
-      text-align: center;
-      padding: 15px;
-      margin-top: 20px;
-      background: #ddd;
-    }
+    body {font-family: 'Segoe UI', sans-serif; margin: 0; background: #f5f5f7; color: #1d1d1f;}
+    header {background: linear-gradient(135deg, #ff7f27, #ffae00); color: white; padding: 40px 20px; text-align: center; border-bottom-left-radius: 30px; border-bottom-right-radius: 30px;}
+    nav {display: flex; justify-content: center; gap: 20px; background: white; padding: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0;}
+    nav button {background: none; border: none; cursor: pointer; display: flex; align-items: center; gap: 5px; padding: 10px 15px; border-radius: 10px; transition: 0.3s;}
+    nav button:hover {background: #ff7f27; color: white; transform: scale(1.05);}    
+    section {display: none; max-width: 1100px; margin: 30px auto; padding: 20px; background: white; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); animation: fadeIn 0.5s ease;}
+    section.active {display: block;}
+
+    .game-area {position: relative; height: 350px; background: linear-gradient(#87ceeb, #ffffff); border-radius: 20px; overflow: hidden; margin-top: 20px;}
+    .sprite {width: 60px; position: absolute; transition: 0.2s;}
+    .coin {width: 30px; position: absolute;}
+
+    .score {font-size: 18px; margin-top: 10px;}
+    .controls {margin-top: 15px; display: flex; gap: 10px; flex-wrap: wrap;}
+    .controls button {padding: 10px 15px; border: none; border-radius: 10px; cursor: pointer; background: #ff7f27; color: white;}
+
+    @keyframes fadeIn {from {opacity: 0;} to {opacity: 1;}}
+    footer {text-align: center; padding: 20px; color: #777;}
   </style>
 </head>
 <body>
 
 <header>
-  <h1>All About Scratch</h1>
-  <p>The Complete Guide to Scratch Programming</p>
+  <h1>Scratch Programming</h1>
+  <p>Complete Interactive Guide</p>
 </header>
 
 <nav>
-  <a href="#" onclick="showTab('home')">Home</a>
-  <a href="#" onclick="showTab('why')">Why Scratch?</a>
-  <a href="#" onclick="showTab('contact')">Contact</a>
+  <button onclick="showTab('home')"><span class="material-icons">home</span>Home</button>
+  <button onclick="showTab('why')"><span class="material-icons">lightbulb</span>Why</button>
+  <button onclick="showTab('demo')"><span class="material-icons">sports_esports</span>Game</button>
+  <button onclick="showTab('contact')"><span class="material-icons">chat</span>Contact</button>
 </nav>
 
 <section id="home" class="active">
   <h2>What is Scratch?</h2>
-  <p>Scratch is a free, block-based visual programming language created by MIT. It allows users to create games, animations, and interactive stories.</p>
+  <p>Scratch is a visual programming language developed by MIT that allows users to build games, animations, and stories using drag-and-drop blocks.</p>
 
-  <h2>Main Components</h2>
+  <h3>Key Features</h3>
   <ul>
-    <li>Stage</li>
-    <li>Sprites</li>
-    <li>Blocks</li>
-    <li>Scripts Area</li>
+    <li>Block-based coding (no typing)</li>
+    <li>Beginner-friendly interface</li>
+    <li>Supports animations, games, and apps</li>
+    <li>Online sharing and remixing</li>
   </ul>
 
-  <h2>Programming Concepts</h2>
+  <h3>Main Components</h3>
   <ul>
-    <li>Loops</li>
-    <li>Conditionals</li>
-    <li>Variables</li>
+    <li><strong>Sprites:</strong> Characters you control</li>
+    <li><strong>Stage:</strong> Where the project runs</li>
+    <li><strong>Scripts:</strong> Code blocks</li>
+    <li><strong>Backdrops:</strong> Backgrounds</li>
+  </ul>
+
+  <h3>Programming Concepts</h3>
+  <ul>
+    <li>Loops (repeat, forever)</li>
+    <li>Conditionals (if, else)</li>
+    <li>Variables (store data)</li>
+    <li>Events (start actions)</li>
+  </ul>
+
+  <h3>What You Can Create</h3>
+  <ul>
+    <li>Games (platformers, racing, puzzles)</li>
+    <li>Animations</li>
+    <li>Interactive stories</li>
+    <li>Educational simulations</li>
   </ul>
 </section>
 
 <section id="why">
   <h2>Why Learn Scratch?</h2>
-  <p>Scratch is one of the best tools for beginners to start coding.</p>
+
+  <h3>Easy for Beginners</h3>
   <ul>
-    <li>Easy to learn</li>
-    <li>Visual and fun</li>
-    <li>Builds logical thinking</li>
-    <li>Encourages creativity</li>
-    <li>Great first step before real programming languages</li>
+    <li>No coding experience needed</li>
+    <li>No syntax errors</li>
+    <li>Visual learning system</li>
   </ul>
 
-  <p>It helps students understand how coding works without worrying about syntax errors.</p>
+  <h3>Educational Value</h3>
+  <ul>
+    <li>Teaches logic and algorithms</li>
+    <li>Improves problem-solving</li>
+    <li>Enhances creativity</li>
+  </ul>
+
+  <h3>Fun & Engaging</h3>
+  <ul>
+    <li>Feels like playing a game</li>
+    <li>Instant visual results</li>
+    <li>Highly interactive</li>
+  </ul>
+
+  <h3>Community & Sharing</h3>
+  <ul>
+    <li>Millions of users worldwide</li>
+    <li>Share projects online</li>
+    <li>Learn by remixing</li>
+  </ul>
+
+  <h3>Future Benefits</h3>
+  <ul>
+    <li>Prepares for real coding languages</li>
+    <li>Builds strong foundation</li>
+    <li>Useful for tech careers</li>
+  </ul>
+</section>
+
+<section id="demo">
+  <h2>🎮 Collect the Coins Game</h2>
+  <p>Move the Scratch cat and collect coins to increase your score. This demonstrates basic programming logic like movement, collision detection, and scoring.</p>
+
+  <div class="game-area" id="gameArea">
+    <img id="sprite" class="sprite" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Scratch_cat.png/300px-Scratch_cat.png">
+  </div>
+
+  <div class="score">Score: <span id="score">0</span></div>
+
+  <div class="controls">
+    <button onclick="move('up')">⬆</button>
+    <button onclick="move('down')">⬇</button>
+    <button onclick="move('left')">⬅</button>
+    <button onclick="move('right')">➡</button>
+    <button onclick="resetGame()">Reset</button>
+  </div>
+
+  <h3>How It Works</h3>
+  <ul>
+    <li>Each button moves the sprite</li>
+    <li>Coins appear randomly</li>
+    <li>Touching a coin increases score</li>
+    <li>Game resets with button</li>
+  </ul>
 </section>
 
 <section id="contact">
-  <h2>Contact via WhatsApp</h2>
-  <p>If you have questions, feel free to contact us on WhatsApp:</p>
-  <p><strong>+357 94020504</strong></p>
-  <p>
-    <a href="https://wa.me/35794020504" target="_blank">Click here to chat on WhatsApp</a>
-  </p>
+  <h2>Contact</h2>
+  <p>If you have questions or want help learning Scratch, contact us via WhatsApp.</p>
+  <h3>+357 94020504</h3>
+  <p>Click the link below to start chatting instantly.</p>
+  <a href="https://wa.me/35794020504" target="_blank">Open WhatsApp</a>
 </section>
 
-<footer>
-  <p>© 2026 Scratch Complete Guide</p>
-</footer>
+<footer>© 2026 Scratch Guide</footer>
 
 <script>
 function showTab(tabId) {
-  const sections = document.querySelectorAll("section");
-  sections.forEach(sec => sec.classList.remove("active"));
-  document.getElementById(tabId).classList.add("active");
+  document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+  document.getElementById(tabId).classList.add('active');
 }
+
+let x = 100, y = 100, score = 0;
+const step = 20;
+const sprite = document.getElementById('sprite');
+const gameArea = document.getElementById('gameArea');
+
+sprite.style.left = x + 'px';
+sprite.style.top = y + 'px';
+
+function move(dir) {
+  if(dir==='up') y-=step;
+  if(dir==='down') y+=step;
+  if(dir==='left') x-=step;
+  if(dir==='right') x+=step;
+  sprite.style.left = x+'px';
+  sprite.style.top = y+'px';
+  checkCollision();
+}
+
+function spawnCoin() {
+  const coin = document.createElement('img');
+  coin.src = 'https://cdn-icons-png.flaticon.com/512/138/138292.png';
+  coin.className = 'coin';
+  coin.style.left = Math.random()*300 + 'px';
+  coin.style.top = Math.random()*250 + 'px';
+  gameArea.appendChild(coin);
+}
+
+function checkCollision() {
+  const coins = document.querySelectorAll('.coin');
+  coins.forEach(c => {
+    const cx = parseInt(c.style.left);
+    const cy = parseInt(c.style.top);
+    if(Math.abs(cx - x) < 30 && Math.abs(cy - y) < 30) {
+      c.remove();
+      score++;
+      document.getElementById('score').innerText = score;
+      spawnCoin();
+    }
+  });
+}
+
+function resetGame() {
+  score = 0;
+  document.getElementById('score').innerText = score;
+  document.querySelectorAll('.coin').forEach(c => c.remove());
+  spawnCoin();
+}
+
+spawnCoin();
 </script>
 
 </body>
