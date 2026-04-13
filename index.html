@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All About Scratch</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #ff7f27;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      display: block;
+    }
+    nav a:hover {
+      background: #ff7f27;
+    }
+    section {
+      display: none;
+      padding: 25px;
+      max-width: 1000px;
+      margin: auto;
+      background: white;
+      margin-top: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    section.active {
+      display: block;
+    }
+    h2 {
+      color: #ff7f27;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      background: #ddd;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>All About Scratch</h1>
+  <p>The Complete Guide to Scratch Programming</p>
+</header>
+
+<nav>
+  <a href="#" onclick="showTab('home')">Home</a>
+  <a href="#" onclick="showTab('why')">Why Scratch?</a>
+  <a href="#" onclick="showTab('contact')">Contact</a>
+</nav>
+
+<section id="home" class="active">
+  <h2>What is Scratch?</h2>
+  <p>Scratch is a free, block-based visual programming language created by MIT. It allows users to create games, animations, and interactive stories.</p>
+
+  <h2>Main Components</h2>
+  <ul>
+    <li>Stage</li>
+    <li>Sprites</li>
+    <li>Blocks</li>
+    <li>Scripts Area</li>
+  </ul>
+
+  <h2>Programming Concepts</h2>
+  <ul>
+    <li>Loops</li>
+    <li>Conditionals</li>
+    <li>Variables</li>
+  </ul>
+</section>
+
+<section id="why">
+  <h2>Why Learn Scratch?</h2>
+  <p>Scratch is one of the best tools for beginners to start coding.</p>
+  <ul>
+    <li>Easy to learn</li>
+    <li>Visual and fun</li>
+    <li>Builds logical thinking</li>
+    <li>Encourages creativity</li>
+    <li>Great first step before real programming languages</li>
+  </ul>
+
+  <p>It helps students understand how coding works without worrying about syntax errors.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact via WhatsApp</h2>
+  <p>If you have questions, feel free to contact us on WhatsApp:</p>
+  <p><strong>+357 94020504</strong></p>
+  <p>
+    <a href="https://wa.me/35794020504" target="_blank">Click here to chat on WhatsApp</a>
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Scratch Complete Guide</p>
+</footer>
+
+<script>
+function showTab(tabId) {
+  const sections = document.querySelectorAll("section");
+  sections.forEach(sec => sec.classList.remove("active"));
+  document.getElementById(tabId).classList.add("active");
+}
+</script>
+
+</body>
+</html>
